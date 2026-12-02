@@ -2,7 +2,7 @@
 
 당신의 행동에 따라 이야기가 바뀌는 AI 마스터와 함께하는 텍스트 모험 게임입니다. Streamlit과 Google Gemini API로 만들었습니다.
 
-🔗 **데모**: (배포 주소를 여기에 입력하세요)
+🔗 **데모**: https://storygameai-95nngrubjanr62m2x7ttj8.streamlit.app/
 
 ## 결과 화면
 
