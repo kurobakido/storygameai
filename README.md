@@ -4,10 +4,6 @@
 
 🔗 **데모**: https://storygameai-95nngrubjanr62m2x7ttj8.streamlit.app/
 
-## 결과 화면
-
-![결과 화면](images/result.png)
-
 ## 주요 기능
 
 - AI 게임 마스터(네모트론)가 행동에 맞춰 이야기를 이어 감
